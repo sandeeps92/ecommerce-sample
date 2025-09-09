@@ -1,0 +1,8 @@
+[
+  {
+    "userId": 1,
+    "items": [
+      { "productId": 2, "quantity": 1 }
+    ]
+  }
+] 

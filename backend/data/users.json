@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Customer",
+    "email": "alice@example.com",
+    "password": "$2b$10$wH8Qw1Qw1Qw1Qw1Qw1Qw1u1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw",
+    "role": "customer",
+    "blocked": false
+  },
+  {
+    "id": 2,
+    "name": "Bob Dealer",
+    "email": "bob@example.com",
+    "password": "$2b$10$wH8Qw1Qw1Qw1Qw1Qw1Qw1u1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw",
+    "role": "dealer",
+    "blocked": false
+  },
+  {
+    "id": 3,
+    "name": "Carol Admin",
+    "email": "carol@example.com",
+    "password": "$2b$10$wH8Qw1Qw1Qw1Qw1Qw1Qw1u1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw",
+    "role": "admin",
+    "blocked": false
+  }
+] 
